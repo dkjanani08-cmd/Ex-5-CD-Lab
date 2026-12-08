@@ -71,7 +71,8 @@ void yyerror(const char *msg) {
 ```
 
 # OUTPUT
-<img width="806" height="597" alt="Screenshot 2026-12-08 170054" src="https://github.com/user-attachments/assets/39e4f521-2899-4cbb-a0b1-7e54ab2f54f6" />
+![Uploading image.png…]()
+
 
 
 
